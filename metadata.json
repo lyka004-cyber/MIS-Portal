@@ -1,0 +1,6 @@
+{
+  "name": "ICT Repair Request System - LGU San Jose",
+  "description": "Official Management Information Systems (MIS) Unit ICT Repair Request System for LGU San Jose, Occidental Mindoro",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

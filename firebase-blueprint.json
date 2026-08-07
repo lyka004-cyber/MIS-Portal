@@ -1,0 +1,75 @@
+{
+  "entities": {
+    "requests": {
+      "title": "Repair Requests",
+      "description": "Municipal equipment repair requests and MIS tracking",
+      "properties": {
+        "id": { "type": "string" },
+        "trackingNo": { "type": "string" },
+        "employeeId": { "type": "string" },
+        "employeeName": { "type": "string" },
+        "officeDivision": { "type": "string" },
+        "email": { "type": "string" },
+        "contactNo": { "type": "string" },
+        "equipmentType": { "type": "string" },
+        "brandModel": { "type": "string" },
+        "serialNo": { "type": "string" },
+        "issueDescription": { "type": "string" },
+        "urgency": { "type": "string" },
+        "status": { "type": "string" },
+        "dateSubmitted": { "type": "string" },
+        "assignedTechnician": { "type": "string" },
+        "scheduledDate": { "type": "string" },
+        "scheduledTime": { "type": "string" },
+        "repairPerformed": { "type": "string" },
+        "partsUsed": { "type": "string" },
+        "technicianRemarks": { "type": "string" }
+      },
+      "required": ["id", "employeeId", "employeeName", "equipmentType", "issueDescription", "status", "dateSubmitted"]
+    },
+    "users": {
+      "title": "User Profiles",
+      "description": "Registered municipal employees and MIS admins",
+      "properties": {
+        "id": { "type": "string" },
+        "fullName": { "type": "string" },
+        "email": { "type": "string" },
+        "contactNo": { "type": "string" },
+        "officeDivision": { "type": "string" },
+        "employeeId": { "type": "string" },
+        "role": { "type": "string" },
+        "status": { "type": "string" },
+        "dateRegistered": { "type": "string" }
+      },
+      "required": ["id", "fullName", "email", "role", "status"]
+    },
+    "announcements": {
+      "title": "Announcements",
+      "description": "Public and internal LGU MIS announcements",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "content": { "type": "string" },
+        "category": { "type": "string" },
+        "date": { "type": "string" },
+        "author": { "type": "string" },
+        "pinned": { "type": "boolean" }
+      },
+      "required": ["id", "title", "content", "category", "date", "author"]
+    },
+    "notifications": {
+      "title": "App Notifications",
+      "description": "User notifications for repair status changes",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "title": { "type": "string" },
+        "message": { "type": "string" },
+        "type": { "type": "string" },
+        "date": { "type": "string" },
+        "read": { "type": "boolean" }
+      },
+      "required": ["id", "userId", "title", "message", "read"]
+    }
+  }
+}
